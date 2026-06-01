@@ -1,0 +1,275 @@
+
+* {
+    margin: 0rem;
+    padding: 0rem;
+    font-family: "Poppins", Sans-Serif;
+}
+
+body {
+    background-color: #000;
+}
+
+.chinni {
+    color: white;
+    position: relative;
+    z-index: 10;
+    font-weight: 100;
+    font-size: 1rem;
+    text-align: center;
+}
+
+.bg-main {
+    background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/83e8c151-107d-4e8f-b95a-d2ba99d49bb9/f1ac72e1-5adc-4caf-bceb-e8ec775414ac/IN-en-20230213-popsignuptwoweeks-perspective_alpha_website_medium.jpg");
+    height: 50rem;
+    background-size: max(1440px, 100vw);
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.bg-main .box {
+    height: 50rem;
+    opacity: 0.69;
+    background-color: #000;
+    width: 100%;
+    top: 0;
+    position: absolute;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 75vw;
+    margin: auto;
+    height: 62px;
+    padding-top: 15px;
+}
+
+
+.nav-image {
+    color: red;
+    width: 100px;
+    height: 30px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button,
+nav select {
+    position: relative;
+    z-index: 10;
+
+}
+
+.bg-main nav div {
+    display: flex;
+    justify-content: space-around;
+    min-width: 20vw;
+}
+
+.hero {
+    font-family: "Martel Sans", Sans-Serif;
+    width: 100vw;
+    height: calc(100% - 180px);
+    display: flex;
+    align-items: center;
+    color: #fff;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.language-button {
+    background-color: transparent;
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-right: 5px;
+    border-radius: 5px;
+}
+
+.red-btn {
+    background-color: red;
+    color: white;
+    position: relative;
+    z-index: 10;
+    border-style: solid;
+    border-width: 0px;
+    border-radius: 5px;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.sign-in-btn {
+    background-color: red;
+    border-style: solid;
+    border-width: 0px;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+
+.unlimited-heading {
+    color: white;
+    position: relative;
+    z-index: 10;
+    font-weight: 700;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.span-cap {
+    font-size: 20px;
+    text-align: center;
+    color: white;
+    position: relative;
+    z-index: 10;
+    margin: 5px;
+}
+
+.bg-main-input {
+    position: relative;
+    z-index: 10;
+    background-color: transparent;
+    color: #b6bbbe;
+    border-style: solid;
+    border-width: 2px;
+    padding: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    margin-top: 15px;
+    border-radius: 7px;
+}
+
+.sections {
+    font-family: "Martel Sans", Sans-Serif;
+    width: 100vw;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+.first-enjoy-heading {
+    font-weight: bold;
+    color: white;
+    position: relative;
+    font-size: 35px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.first-span-cap {
+    color: white;
+    font-size: 15px;
+    text-align: center;
+}
+
+.first-image {
+    height: 20rem;
+}
+
+.first-bg-image {
+    background-image: url("https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png");
+    background-size: cover;
+    height: 18rem;
+    width: 23rem;
+    display: flex;
+    align-items: center;
+
+}
+
+.second-section-image {
+    background-image: url("https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/mobile-0819.jpg");
+    background-size: cover;
+    height: 20rem;
+    width: 13rem;
+
+    padding: 1rem;
+}
+
+.nft-video {
+    height: 10rem;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.second-stranger-container {
+    border: 3px solid rgb(39, 37, 37);
+    border-radius: 7px;
+    padding: 10px;
+    height: 5rem;
+    width: 23rem;
+    margin: 15rem 2rem;
+    background-color: #000;
+}
+
+.hr-line {
+    border: 5px solid rgb(39, 37, 37);
+    margin-top: 0px;
+}
+
+.second-image {
+    height: 60px;
+    width: 60px;
+}
+
+.stranger-card-container {
+    padding-left: 10px;
+}
+
+.stranger-card-container h1 {
+    font-size: 20px;
+}
+
+.stranger-card-container span {
+    color: blue;
+}
+
+.download-icon {
+    color: white;
+    font-size: 2rem;
+    margin: 1rem;
+}
+
+.question-main-container {
+    list-style-type: none;
+}
+
+.questions-container {
+    padding: 20px 25px;
+}
+
+.question-container {
+    background-color: rgb(45, 45, 45);
+    border-radius: 0em;
+    color: white;
+    padding: 10px;
+    font-family: "Roboto";
+    margin-top: 10px;
+}
+
+.question-container h1 {
+    font-size: 20px;
+}
+
+.question-container i {
+    font-size: 1.5rem;
+}
+
+.des-margin {
+    margin-top: 1px;
+    padding: 10px;
+}
+
+.footer-section {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.footer-elements {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: underline;
+}

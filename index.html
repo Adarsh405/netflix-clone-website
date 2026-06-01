@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Netflix Clone Website">
+    <meta name="keywords" content="HTML, CSS, Javascript">
+    <meta name="author" content="Adarsh Kothagattu">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix-India - Watch TV Shows Online, Watch Movies Online</title>
+    <link rel="shortcut Icon" type="x-icon" href="./favicon.ico">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous" />
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/ac42c3b1f7.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="styles.css"/>
+
+</head>
+<body>
+    <div class="bg-main">
+        <nav class="nav-bar" id="wf">
+            <span><img src="http://www.pngall.com/wp-content/uploads/4/Netflix-Logo-HD.png" height="40em" alt="Netflix_logo" class="nav-image mr-auto" /></span>
+            <div class="ml-auto">
+                <select class="button language-button">
+                    <option value="en" selected>English</option>
+                    <option value="tl">Telugu</option>
+                    <option value="hn">Hindi</option>
+                </select>
+                <button class="button sign-in-btn pl-3 pr-3 p-1">Sign-In</button>
+            </div>
+        </nav>
+        <div class="box"></div>
+        <div class="hero">
+            <span class="unlimited-heading" id="span">Unlimited movies, TV shows and more</span>
+            <span class="span-cap" id="span2">Watch anywhere. Cancel anytime.</span>
+            <span class="span-cap" id="span3">Ready to watch? Enter your email to create or restart your membership.</span>
+            <div id="abcd">
+
+            </div>
+            <div class="hero-buttons" id="span4">
+                <input type="text" placeholder="Email Address" class="bg-main-input" id="input">
+                <button class="button red-btn" id="getStarted">Get Started &gt;</button>
+            </div>
+        </div>
+
+    </div>
+    <hr class="hr-line" />
+    <!--section1-->
+    <section class="first">
+        <div class="container sections">
+            <div class="row p-4">
+                <div class="col-12 col-md-6 d-flex flex-column">
+                    <span class="first-enjoy-heading">Enjoy on your TV</span>
+                    <span class="first-span-cap mt-3">Watch on smart TVs, PlayStation, Xbox, Chromecast,Apple TV, Blu-ray players and more.</span>
+                </div>
+                <div class="col-12 col-md-6 d-flex flex-row justify-content-center">
+                    <div class="first-bg-image d-flex flex-row justify-content-center">
+                        <video autoplay muted class="mb-3 ml-3 nft-video">
+                            <source src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/video-tv-in-0819.m4v" type="video/mp4">
+                            <source src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/video-tv-in-0819.m4v" type="video/ogg">
+                        </video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="hr-line" />
+    <!--section2-->
+    <section class="second">
+        <div class="container sections">
+            <div class="row">
+                <div class="col-12 col-md-6 d-flex flex-column order-1 order-md-2">
+                    <span class="first-enjoy-heading">Download your shows to watch offline</span>
+                    <span class="first-span-cap mt-3">Save your favourites easily and always have something to watch.</span>
+                </div>
+                <div class="col-12 col-md-6 order-2 order-md-1 second-section-image d-flex flex-row justify-content-center">
+                    <div class="second-stranger-container d-flex flex-row">
+                        <div>
+                            <img src="https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/boxshot.png" class="second-image" />
+                        </div>
+                        <div class="stranger-card-container">
+                            <h1 class="stranger-heading">Stranger Things</h1>
+                            <span>Downloading...</span>
+                        </div>
+                        <div class="ml-auto">
+                            <i class="fa-solid fa-download text-white download-icon"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr class="hr-line" />
+    <!--section3-->
+    <section class="third">
+        <div class="container sections">
+            <div class=" row p-4">
+                <div class="col-12 col-md-6 d-flex flex-column">
+                    <span class="first-enjoy-heading">Watch everywhere</span>
+                    <span class="first-span-cap mt-3">Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</span>
+                </div>
+                <div class="col-12 col-md-6">
+                    <img src="https://res.cloudinary.com/ddode3ewq/image/upload/v1692461761/watch_bg_wc0u4o.png" class="first-image w-100" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr class="hr-line" />
+    <!--section4-->
+    <section class="fourth">
+        <div class="container sections">
+            <div class=" row p-3">
+                <div class="col-12 col-md-6 d-flex flex-column order-1 order-md-2">
+                    <span class="first-enjoy-heading">Create profiles for kids</span>
+                    <span class="first-span-cap mt-3">Send children on adventures with their favourite characters in a space made just for them—free with your membership.</span>
+                </div>
+                <div class="col-12 col-md-6 order-2 order-md-1">
+                    <img src="https://occ-0-4857-2186.1.nflxso.net/dnm/api/v6/19OhWN2dO19C9txTON9tvTFtefw/AAAABVr8nYuAg0xDpXDv0VI9HUoH7r2aGp4TKRCsKNQrMwxzTtr-NlwOHeS8bCI2oeZddmu3nMYr3j9MjYhHyjBASb1FaOGYZNYvPBCL.png?r=54d" class="first-image w-100" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <hr class="hr-line" />
+    <section class="five">
+        <h1 class="unlimited-heading text-center mt-5">Frequently Asked Questions</h1>
+        <ul class="questions-container" id="questionsContainer">
+        </ul>
+        <div class="text-center mb-5">
+            <span class="span-cap">Ready to watch? Enter your email to create or restart your membership.</span>
+            <div class="hero-buttons text-center">
+                <input type="text" placeholder="Email Address" class="bg-main-input">
+                <button class="button red-btn">Get Started &gt;</button>
+            </div>
+        </div>
+    </section>
+    <hr class="hr-line" />
+    <footer class="footer-section mt-4 mb-4">
+        <div class="container">
+            <div class="row p-3">
+                <span class="col-12">Questions? Call <a class="footer-elements">000-800-919-1694</a></span>
+                <a class="col-6 col-md-3 footer-elements mt-3">FAQ</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Help Centre</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Account</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Media Centre</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Investor Relations</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Jobs</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Ways to Watch</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Terms of Use</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Privacy</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Cookie Preferences</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Corporate Information</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Contact Us</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Speed Test</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Legal Notices</a>
+                <a class="col-6 col-md-3 footer-elements mt-3">Only on Netflix</a>
+                <div class="col-12 mt-3">
+                    <select class="button language-button pl-3 pr-3 pt-2 pb-2">
+                        <option value="en" selected>English</option>
+                        <option value="tl">Telugu</option>
+                        <option value="hn">Hindi</option>
+                    </select>
+                </div>
+                <p class="footer-section mt-3 col-12">Netflix India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="text/javascript" src="script.js"></script>
+</body>
+</html>
